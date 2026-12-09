@@ -1,0 +1,29 @@
+# Feature definitions for the quality prediction model.
+# Swap these per industry — the API and code stay the same.
+
+features:
+  - name: temperature
+    unit: celsius
+    description: "Process temperature"
+    required: true
+  - name: pressure
+    unit: bar
+    description: "Process pressure"
+    required: true
+  - name: mixing_time
+    unit: minutes
+    description: "Mixing / processing duration"
+    required: true
+  - name: batch_size
+    unit: kg
+    description: "Batch size"
+    required: true
+  - name: raw_material_quality_index
+    unit: "0-100"
+    description: "Incoming raw material quality score"
+    required: false
+
+target:
+  name: defect_rate
+  unit: percent
+  description: "Defect rate of the batch"

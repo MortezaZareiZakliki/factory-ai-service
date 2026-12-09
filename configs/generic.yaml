@@ -1,0 +1,17 @@
+app:
+  name: "Factory AI Service"
+  version: "1.0.0"
+
+model:
+  quality:
+    path: "artifacts/quality_model.joblib"
+    type: "random_forest"
+    version: "v1"
+  anomaly:
+    path: "artifacts/anomaly_model.joblib"
+    type: "isolation_forest"
+    version: "v1"
+
+database:
+  enabled: false
+  schema: "dbo"
